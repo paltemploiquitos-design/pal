@@ -1,0 +1,33 @@
+{
+  "name": "PAL SSOMA · Templo Iquitos",
+  "short_name": "PAL SSOMA",
+  "description": "Programa de Actividades de Liderazgo - Cosapi Templo Iquitos CR 3145",
+  "id": "/pal/",
+  "start_url": "/pal/?app=1",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef5fa",
+  "theme_color": "#0A8CCC",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

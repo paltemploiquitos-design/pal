@@ -12,19 +12,19 @@
   "lang": "es",
   "icons": [
     {
-      "src": "icon-pal-192.png",
+      "src": "icon-pal-v2-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-pal-512.png",
+      "src": "icon-pal-v2-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-pal-maskable-512.png",
+      "src": "icon-pal-v2-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

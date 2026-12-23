@@ -1,6 +1,6 @@
 // Portal PAL: siempre busca la version mas reciente; usa la copia guardada solo si no hay senal.
-const C = 'pal-v2';
-const BASE = ['./', 'index.html', 'manifest.webmanifest', 'icon-pal-192.png', 'icon-pal-512.png'];
+const C = 'pal-v3';
+const BASE = ['./', 'index.html', 'manifest.webmanifest', 'icon-pal-v2-192.png', 'icon-pal-v2-512.png', 'logo-cero-accidentes.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(BASE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(self.clients.claim()); });
 self.addEventListener('fetch', e => {
